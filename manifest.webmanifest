@@ -1,4 +1,4 @@
-{ "name": "Living Economy", "short_name": "Economy", "start_url": "./", "display": "standalone",
+{ "name": "Nomad: Living Economy", "short_name": "Nomad", "start_url": "./", "display": "standalone",
   "background_color": "#0b1220", "theme_color": "#0b1220",
   "icons": [
     { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
