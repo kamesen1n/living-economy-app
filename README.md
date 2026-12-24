@@ -1,7 +1,7 @@
 <p align="center"><img src="icon-192.png" width="120" alt="Nomad: Living Economy"></p>
 <h1 align="center">Nomad: Living Economy</h1>
 <p align="center"><b>Earn. Live. Move.</b></p>
-<p align="center"><a href="https://kamesen1n.github.io/living-economy-app/"><b>▶ Play in your browser</b></a> &nbsp;·&nbsp; <a href="https://github.com/kamesen1n/living-economy-app/releases/latest/download/Nomad.apk"><b>📱 Download for Android</b></a></p>
+<p align="center"><a href="https://kamesen1n.github.io/living-economy-app/"><b>▶ Play in your browser</b></a> &nbsp;·&nbsp; <a href="https://kamesen1n.github.io/living-economy-app/Nomad.apk"><b>📱 Download for Android</b></a></p>
 <p align="center"><a href="#english">English</a> · <a href="#русский">Русский</a></p>
 
 <p align="center">
@@ -48,7 +48,7 @@ A free pixel-art life and economy game about living as a nomad anywhere in the w
 
 **How to play:** open [the game](https://kamesen1n.github.io/living-economy-app/play/) and tap "Play as guest". To try it without saving anything, use the [demo](https://kamesen1n.github.io/living-economy-app/play/?demo).
 
-**On Android:** download [Nomad.apk](https://github.com/kamesen1n/living-economy-app/releases/latest/download/Nomad.apk), open it and allow your browser to install apps. The app updates its content by itself. It needs Android 7 or newer.
+**On Android:** download [Nomad.apk](https://kamesen1n.github.io/living-economy-app/Nomad.apk), open it and allow your browser to install apps. The app updates its content by itself. It needs Android 7 or newer.
 
 Found a bug or have an idea? [Open an issue](https://github.com/kamesen1n/living-economy-app/issues).
 
@@ -89,6 +89,6 @@ Found a bug or have an idea? [Open an issue](https://github.com/kamesen1n/living
 
 **Как начать:** открой [игру](https://kamesen1n.github.io/living-economy-app/play/) и нажми «Играть как гость». Просто посмотреть, без сохранения, можно в [демо](https://kamesen1n.github.io/living-economy-app/play/?demo).
 
-**На Android:** скачай [Nomad.apk](https://github.com/kamesen1n/living-economy-app/releases/latest/download/Nomad.apk), открой файл и разреши браузеру ставить приложения. Игра внутри обновляется сама. Нужен Android 7 или новее.
+**На Android:** скачай [Nomad.apk](https://kamesen1n.github.io/living-economy-app/Nomad.apk), открой файл и разреши браузеру ставить приложения. Игра внутри обновляется сама. Нужен Android 7 или новее.
 
 Нашёл ошибку или есть идея? [Напиши сюда](https://github.com/kamesen1n/living-economy-app/issues).
