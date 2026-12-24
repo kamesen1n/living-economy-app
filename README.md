@@ -44,6 +44,7 @@ A free pixel-art life and economy game about living as a nomad anywhere in the w
 - This is an early test version, so things will change and bugs happen.
 - The game speaks English and Russian. Switch on the first screen or in More.
 - The game is free. All money in it is virtual.
+- To improve the game we record when players visit and how far they get. We don't ask for your name, email or location.
 - For now you play as a guest: your character lives only in the browser or the app where you started. Clear its data, sign out or uninstall the app, and the character is gone. The browser and the app have separate characters. Proper accounts are on the way.
 
 **How to play:** open [the game](https://kamesen1n.github.io/living-economy-app/play/) and tap "Play as guest". To try it without saving anything, use the [demo](https://kamesen1n.github.io/living-economy-app/play/?demo).
@@ -85,6 +86,7 @@ Found a bug or have an idea? [Open an issue](https://github.com/kamesen1n/living
 - Это ранняя тестовая версия: многое поменяется, ошибки возможны.
 - Игра на русском и английском. Язык меняется на первом экране и в «Ещё».
 - Игра бесплатная. Все деньги в ней игровые.
+- Чтобы улучшать игру, мы записываем, когда игроки заходят и как далеко продвинулись. Имя, почту и местоположение не спрашиваем.
 - Пока вход только гостевой: персонаж живёт в том браузере или приложении, где ты начал. Если очистить данные, выйти или удалить приложение, персонаж пропадёт. В браузере и в приложении персонажи разные. Постоянные аккаунты сделаем позже.
 
 **Как начать:** открой [игру](https://kamesen1n.github.io/living-economy-app/play/) и нажми «Играть как гость». Просто посмотреть, без сохранения, можно в [демо](https://kamesen1n.github.io/living-economy-app/play/?demo).
