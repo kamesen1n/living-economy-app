@@ -1,0 +1,73 @@
+<p align="center"><img src="icon-192.png" width="120" alt="Nomad: Living Economy"></p>
+<h1 align="center">Nomad: Living Economy</h1>
+<p align="center"><b>Earn. Live. Move.</b></p>
+<p align="center"><a href="https://kamesen1n.github.io/living-economy-app/"><b>▶ Play in your browser</b></a> &nbsp;·&nbsp; 📱 Android APK: coming soon</p>
+<p align="center"><a href="#english">English</a> · <a href="#русский">Русский</a></p>
+
+<p align="center">
+  <img src="readme/globe.jpg" width="24%" alt="Choosing a city on the globe">
+  <img src="readme/goa.jpg" width="24%" alt="North Goa by day">
+  <img src="readme/phuket-night.jpg" width="24%" alt="Patong at night">
+  <img src="readme/nhatrang.jpg" width="24%" alt="Opening a business in Nha Trang">
+</p>
+
+## English
+
+A free pixel-art life and economy game about living as a nomad in Asia. You arrive in a city by the sea with a little cash and a backpack. Rent a hostel bed, find a job, open your first business, and when it can run without you, move on to the next country.
+
+**What you can do now**
+- Start in one of three places: **Nha Trang** (Vietnam), **Phuket** (Thailand) or **North Goa** (India). Each has its own map, currency and sights.
+- Work as a courier, waiter, guide and more. Every order is a small task on a living map with people, bikes and boats.
+- Rent a home, from a hostel bed to a villa. Better homes give more energy.
+- Open businesses, hire managers and earn while you are away.
+- Build your reputation: it raises your pay and opens better jobs and new cities.
+- Watch day and night follow the real local time of each city.
+
+**A fair economy.** A game day lasts 6 hours and the world keeps going without you. If you take a break, your costs shrink every day, so you won't come back to a debt.
+
+**What's planned**
+- Player profiles, ratings, friends and hiring each other
+- Your own home, bigger businesses, events and weather
+- Visas, flights and other bits of real nomad life
+- More places: Da Nang, Cambodia, Laos, Bali, the Philippines, Sri Lanka, Nepal, South Korea, Armenia
+- English interface and an Android version
+
+**Good to know**
+- This is an early test version, so things will change and bugs happen.
+- The interface is in Russian for now.
+- The game is free. All money in it is virtual.
+- A guest account lives only in your browser. To keep your progress, sign up with an email from the start.
+
+**How to play:** open [the game](https://kamesen1n.github.io/living-economy-app/) and tap "Играть как гость" (Play as guest). To try it without saving anything, use the [demo](https://kamesen1n.github.io/living-economy-app/?demo).
+
+Found a bug or have an idea? [Open an issue](https://github.com/kamesen1n/living-economy-app/issues).
+
+## Русский
+
+Бесплатная пиксельная игра про жизнь кочевника и экономику в Азии. Ты приезжаешь в город у моря с рюкзаком и небольшими деньгами. Снимаешь койку в хостеле, находишь работу, открываешь первое дело, а когда оно работает без тебя, переезжаешь в следующую страну.
+
+**Что уже есть**
+- Три места на старте: **Нячанг** (Вьетнам), **Пхукет** (Таиланд) и **Северный Гоа** (Индия). У каждого своя карта, валюта и достопримечательности.
+- Работа курьером, официантом, гидом и не только. Каждый заказ — маленькое дело на живой карте с людьми, байками и лодками.
+- Жильё от койки в хостеле до виллы. Чем лучше дом, тем больше сил.
+- Свои дела и управляющие, которые приносят доход, пока тебя нет.
+- Репутация: она повышает оплату, открывает хорошую работу и новые города.
+- День и ночь по настоящему местному времени каждого города.
+
+**Честная экономика.** Игровой день длится 6 часов, и мир живёт без тебя. Если сделать перерыв, расходы с каждым днём становятся меньше, и в долги отсутствие не загонит.
+
+**Что будет дальше**
+- Профили игроков, рейтинг, друзья и наём друг друга
+- Своё жильё, рост бизнеса, события и погода
+- Визы, перелёты и другие мелочи настоящей кочевой жизни
+- Новые места: Дананг, Камбоджа, Лаос, Бали, Филиппины, Шри-Ланка, Непал, Южная Корея, Армения
+- Английский язык и версия для Android
+
+**Важно знать**
+- Это ранняя тестовая версия: многое поменяется, ошибки возможны.
+- Игра бесплатная. Все деньги в ней игровые.
+- Гостевой персонаж живёт только в твоём браузере. Чтобы не потерять прогресс, сразу регистрируйся по почте.
+
+**Как начать:** открой [игру](https://kamesen1n.github.io/living-economy-app/) и нажми «Играть как гость». Просто посмотреть, без сохранения, можно в [демо](https://kamesen1n.github.io/living-economy-app/?demo).
+
+Нашёл ошибку или есть идея? [Напиши сюда](https://github.com/kamesen1n/living-economy-app/issues).
