@@ -16,7 +16,7 @@
 A free pixel-art life and economy game about living as a nomad in Asia. You arrive in a city by the sea with a little cash and a backpack. Rent a hostel bed, find a job, open your first business, and when it can run without you, move on to the next country.
 
 **What you can do now**
-- Start in one of three places: **Nha Trang** (Vietnam), **Phuket** (Thailand) or **North Goa** (India). Each has its own map, currency and sights.
+- Start in one of three places: **Nha Trang** (Vietnam), **Phuket** (Thailand) or **North Goa** (India). Each has its own map, currency and sights, and you can look around the others before you move.
 - Work as a courier, waiter, guide and more. Every order is a small task on a living map with people, bikes and boats.
 - Rent a home, from a hostel bed to a villa. Better homes give more energy.
 - Open businesses, hire managers and earn while you are away.
@@ -29,7 +29,8 @@ A free pixel-art life and economy game about living as a nomad in Asia. You arri
 - Player profiles, ratings, friends and hiring each other
 - Your own home, bigger businesses, events and weather
 - Visas, flights and other bits of real nomad life
-- More places: Da Nang, Cambodia, Laos, Bali, the Philippines, Sri Lanka, Nepal, South Korea, Armenia
+- More cities in Vietnam, Thailand and India: Da Nang, Bangkok, Samui, Mumbai, Delhi and others
+- More countries: South Korea, Armenia, Indonesia, Cambodia, Laos, the Philippines, Sri Lanka, Nepal
 - English interface and an Android version
 
 **Good to know**
@@ -47,7 +48,7 @@ Found a bug or have an idea? [Open an issue](https://github.com/kamesen1n/living
 Бесплатная пиксельная игра про жизнь кочевника и экономику в Азии. Ты приезжаешь в город у моря с рюкзаком и небольшими деньгами. Снимаешь койку в хостеле, находишь работу, открываешь первое дело, а когда оно работает без тебя, переезжаешь в следующую страну.
 
 **Что уже есть**
-- Три места на старте: **Нячанг** (Вьетнам), **Пхукет** (Таиланд) и **Северный Гоа** (Индия). У каждого своя карта, валюта и достопримечательности.
+- Три места на старте: **Нячанг** (Вьетнам), **Пхукет** (Таиланд) и **Северный Гоа** (Индия). У каждого своя карта, валюта и достопримечательности. Чужой город можно посмотреть ещё до переезда.
 - Работа курьером, официантом, гидом и не только. Каждый заказ — маленькое дело на живой карте с людьми, байками и лодками.
 - Жильё от койки в хостеле до виллы. Чем лучше дом, тем больше сил.
 - Свои дела и управляющие, которые приносят доход, пока тебя нет.
@@ -60,7 +61,8 @@ Found a bug or have an idea? [Open an issue](https://github.com/kamesen1n/living
 - Профили игроков, рейтинг, друзья и наём друг друга
 - Своё жильё, рост бизнеса, события и погода
 - Визы, перелёты и другие мелочи настоящей кочевой жизни
-- Новые места: Дананг, Камбоджа, Лаос, Бали, Филиппины, Шри-Ланка, Непал, Южная Корея, Армения
+- Новые города во Вьетнаме, Таиланде и Индии: Дананг, Бангкок, Самуи, Мумбай, Дели и другие
+- Новые страны: Южная Корея, Армения, Индонезия, Камбоджа, Лаос, Филиппины, Шри-Ланка, Непал
 - Английский язык и версия для Android
 
 **Важно знать**
