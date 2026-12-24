@@ -31,15 +31,15 @@ A free pixel-art life and economy game about living as a nomad in Asia. You arri
 - Visas, flights and other bits of real nomad life
 - More cities in Vietnam, Thailand and India: Da Nang, Bangkok, Samui, Mumbai, Delhi and others
 - More countries: South Korea, Armenia, Indonesia, Cambodia, Laos, the Philippines, Sri Lanka, Nepal
-- English interface and an Android version
+- An Android version
 
 **Good to know**
 - This is an early test version, so things will change and bugs happen.
-- The interface is in Russian for now.
+- The game speaks English and Russian. Switch on the first screen or in More.
 - The game is free. All money in it is virtual.
 - A guest account lives only in your browser. To keep your progress, sign up with an email from the start.
 
-**How to play:** open [the game](https://kamesen1n.github.io/living-economy-app/) and tap "Играть как гость" (Play as guest). To try it without saving anything, use the [demo](https://kamesen1n.github.io/living-economy-app/?demo).
+**How to play:** open [the game](https://kamesen1n.github.io/living-economy-app/) and tap "Play as guest". To try it without saving anything, use the [demo](https://kamesen1n.github.io/living-economy-app/?demo).
 
 Found a bug or have an idea? [Open an issue](https://github.com/kamesen1n/living-economy-app/issues).
 
@@ -63,10 +63,11 @@ Found a bug or have an idea? [Open an issue](https://github.com/kamesen1n/living
 - Визы, перелёты и другие мелочи настоящей кочевой жизни
 - Новые города во Вьетнаме, Таиланде и Индии: Дананг, Бангкок, Самуи, Мумбай, Дели и другие
 - Новые страны: Южная Корея, Армения, Индонезия, Камбоджа, Лаос, Филиппины, Шри-Ланка, Непал
-- Английский язык и версия для Android
+- Версия для Android
 
 **Важно знать**
 - Это ранняя тестовая версия: многое поменяется, ошибки возможны.
+- Игра на русском и английском. Язык меняется на первом экране и в «Ещё».
 - Игра бесплатная. Все деньги в ней игровые.
 - Гостевой персонаж живёт только в твоём браузере. Чтобы не потерять прогресс, сразу регистрируйся по почте.
 
