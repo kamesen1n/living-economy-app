@@ -13,7 +13,9 @@
 
 ## English
 
-A free pixel-art life and economy game about living as a nomad in Asia. You arrive in a city by the sea with a little cash and a backpack. Rent a hostel bed, find a job, open your first business, and when it can run without you, move on to the next country.
+A free pixel-art life and economy game about living as a nomad anywhere in the world. You arrive in a new city with a little cash and a backpack. Rent a hostel bed, find a job, open your first business, and when it can run without you, move on to the next country.
+
+**The whole world is the goal, Asia is the start.** The first three places are by the sea in Vietnam, Thailand and India. The rest of Asia comes next, then Europe, Africa and the Americas.
 
 **What you can do now**
 - Start in one of three places: **Nha Trang** (Vietnam), **Phuket** (Thailand) or **North Goa** (India). Each has its own map, currency and sights, and you can look around the others before you move.
@@ -22,15 +24,19 @@ A free pixel-art life and economy game about living as a nomad in Asia. You arri
 - Open businesses, hire managers and earn while you are away.
 - Build your reputation: it raises your pay and opens better jobs and new cities.
 - Watch day and night follow the real local time of each city.
+- Listen to each country: its own background music, plus the sea, streets and night crickets.
 
 **A fair economy.** A game day lasts 6 hours and the world keeps going without you. If you take a break, your costs shrink every day, so you won't come back to a debt.
 
 **What's planned**
 - Player profiles, ratings, friends and hiring each other
-- Your own home, bigger businesses, events and weather
+- Your own home and bigger businesses
+- Changing weather and local holidays that affect the city and your work
+- More real-life detail in every job: tips, deposits, bike licences and repairs
 - Visas, flights and other bits of real nomad life
 - More cities in Vietnam, Thailand and India: Da Nang, Bangkok, Samui, Mumbai, Delhi and others
-- More countries: South Korea, Armenia, Indonesia, Cambodia, Laos, the Philippines, Sri Lanka, Nepal
+- Next countries: South Korea, Armenia, Indonesia, Cambodia, Laos, the Philippines, Sri Lanka, Nepal
+- Later, other parts of the world: Europe, Africa, North and Latin America
 - An Android version
 
 **Good to know**
@@ -45,7 +51,9 @@ Found a bug or have an idea? [Open an issue](https://github.com/kamesen1n/living
 
 ## Русский
 
-Бесплатная пиксельная игра про жизнь кочевника и экономику в Азии. Ты приезжаешь в город у моря с рюкзаком и небольшими деньгами. Снимаешь койку в хостеле, находишь работу, открываешь первое дело, а когда оно работает без тебя, переезжаешь в следующую страну.
+Бесплатная пиксельная игра про экономику и жизнь кочевника по всему миру. Ты приезжаешь в новый город с рюкзаком и небольшими деньгами. Снимаешь койку в хостеле, находишь работу, открываешь первое дело, а когда оно работает без тебя, переезжаешь в следующую страну.
+
+**Цель — весь мир, Азия — только старт.** Первые три места стоят у моря во Вьетнаме, Таиланде и Индии. Дальше остальная Азия, потом Европа, Африка и обе Америки.
 
 **Что уже есть**
 - Три места на старте: **Нячанг** (Вьетнам), **Пхукет** (Таиланд) и **Северный Гоа** (Индия). У каждого своя карта, валюта и достопримечательности. Чужой город можно посмотреть ещё до переезда.
@@ -54,15 +62,19 @@ Found a bug or have an idea? [Open an issue](https://github.com/kamesen1n/living
 - Свои дела и управляющие, которые приносят доход, пока тебя нет.
 - Репутация: она повышает оплату, открывает хорошую работу и новые города.
 - День и ночь по настоящему местному времени каждого города.
+- Своя фоновая музыка у каждой страны, шум моря, улиц и ночные сверчки.
 
 **Честная экономика.** Игровой день длится 6 часов, и мир живёт без тебя. Если сделать перерыв, расходы с каждым днём становятся меньше, и в долги отсутствие не загонит.
 
 **Что будет дальше**
 - Профили игроков, рейтинг, друзья и наём друг друга
-- Своё жильё, рост бизнеса, события и погода
+- Своё жильё и рост бизнеса
+- Смена погоды и местные праздники, которые влияют на город и работу
+- Больше настоящей жизни в каждой профессии: чаевые, залоги, права и ремонт байка
 - Визы, перелёты и другие мелочи настоящей кочевой жизни
 - Новые города во Вьетнаме, Таиланде и Индии: Дананг, Бангкок, Самуи, Мумбай, Дели и другие
-- Новые страны: Южная Корея, Армения, Индонезия, Камбоджа, Лаос, Филиппины, Шри-Ланка, Непал
+- Следующие страны: Южная Корея, Армения, Индонезия, Камбоджа, Лаос, Филиппины, Шри-Ланка, Непал
+- Потом другие части света: Европа, Африка, Северная и Латинская Америка
 - Версия для Android
 
 **Важно знать**
