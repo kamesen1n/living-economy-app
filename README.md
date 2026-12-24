@@ -1,7 +1,7 @@
 <p align="center"><img src="icon-192.png" width="120" alt="Nomad: Living Economy"></p>
 <h1 align="center">Nomad: Living Economy</h1>
 <p align="center"><b>Earn. Live. Move.</b></p>
-<p align="center"><a href="https://kamesen1n.github.io/living-economy-app/"><b>▶ Play in your browser</b></a> &nbsp;·&nbsp; 📱 Android APK: coming soon</p>
+<p align="center"><a href="https://kamesen1n.github.io/living-economy-app/"><b>▶ Play in your browser</b></a> &nbsp;·&nbsp; <a href="https://github.com/kamesen1n/living-economy-app/releases/latest/download/Nomad.apk"><b>📱 Download for Android</b></a></p>
 <p align="center"><a href="#english">English</a> · <a href="#русский">Русский</a></p>
 
 <p align="center">
@@ -22,6 +22,7 @@ A free pixel-art life and economy game about living as a nomad anywhere in the w
 - Work as a courier, waiter, guide and more. Every order is a small task on a living map with people, bikes and boats.
 - Rent a home, from a hostel bed to a villa. Better homes give more energy.
 - Open businesses, hire managers and earn while you are away.
+- See every business at a glance: the overview on the globe shows what each country earns and where you are needed first.
 - Build your reputation: it raises your pay and opens better jobs and new cities.
 - Watch day and night follow the real local time of each city.
 - Listen to each country: its own background music, plus the sea, streets and night crickets.
@@ -37,15 +38,17 @@ A free pixel-art life and economy game about living as a nomad anywhere in the w
 - More cities in Vietnam, Thailand and India: Da Nang, Bangkok, Samui, Mumbai, Delhi and others
 - Next countries: South Korea, Armenia, Indonesia, Cambodia, Laos, the Philippines, Sri Lanka, Nepal
 - Later, other parts of the world: Europe, Africa, North and Latin America
-- An Android version
+- The game on Google Play
 
 **Good to know**
 - This is an early test version, so things will change and bugs happen.
 - The game speaks English and Russian. Switch on the first screen or in More.
 - The game is free. All money in it is virtual.
-- For now you play as a guest: your character lives only in your browser. Clear its data or sign out, and the character is gone. Proper accounts are on the way.
+- For now you play as a guest: your character lives only in the browser or the app where you started. Clear its data, sign out or uninstall the app, and the character is gone. The browser and the app have separate characters. Proper accounts are on the way.
 
-**How to play:** open [the game](https://kamesen1n.github.io/living-economy-app/) and tap "Play as guest". To try it without saving anything, use the [demo](https://kamesen1n.github.io/living-economy-app/?demo).
+**How to play:** open [the game](https://kamesen1n.github.io/living-economy-app/play/) and tap "Play as guest". To try it without saving anything, use the [demo](https://kamesen1n.github.io/living-economy-app/play/?demo).
+
+**On Android:** download [Nomad.apk](https://github.com/kamesen1n/living-economy-app/releases/latest/download/Nomad.apk), open it and allow your browser to install apps. The app updates its content by itself. It needs Android 7 or newer.
 
 Found a bug or have an idea? [Open an issue](https://github.com/kamesen1n/living-economy-app/issues).
 
@@ -60,6 +63,7 @@ Found a bug or have an idea? [Open an issue](https://github.com/kamesen1n/living
 - Работа курьером, официантом, гидом и не только. Каждый заказ — маленькое дело на живой карте с людьми, байками и лодками.
 - Жильё от койки в хостеле до виллы. Чем лучше дом, тем больше сил.
 - Свои дела и управляющие, которые приносят доход, пока тебя нет.
+- Общий счёт на глобусе: сколько приносит каждая страна и куда зайти первым делом.
 - Репутация: она повышает оплату, открывает хорошую работу и новые города.
 - День и ночь по настоящему местному времени каждого города.
 - Своя фоновая музыка у каждой страны, шум моря, улиц и ночные сверчки.
@@ -75,14 +79,16 @@ Found a bug or have an idea? [Open an issue](https://github.com/kamesen1n/living
 - Новые города во Вьетнаме, Таиланде и Индии: Дананг, Бангкок, Самуи, Мумбай, Дели и другие
 - Следующие страны: Южная Корея, Армения, Индонезия, Камбоджа, Лаос, Филиппины, Шри-Ланка, Непал
 - Потом другие части света: Европа, Африка, Северная и Латинская Америка
-- Версия для Android
+- Игра в Google Play
 
 **Важно знать**
 - Это ранняя тестовая версия: многое поменяется, ошибки возможны.
 - Игра на русском и английском. Язык меняется на первом экране и в «Ещё».
 - Игра бесплатная. Все деньги в ней игровые.
-- Пока вход только гостевой: персонаж живёт в твоём браузере. Если очистить его данные или выйти, персонаж пропадёт. Постоянные аккаунты сделаем позже.
+- Пока вход только гостевой: персонаж живёт в том браузере или приложении, где ты начал. Если очистить данные, выйти или удалить приложение, персонаж пропадёт. В браузере и в приложении персонажи разные. Постоянные аккаунты сделаем позже.
 
-**Как начать:** открой [игру](https://kamesen1n.github.io/living-economy-app/) и нажми «Играть как гость». Просто посмотреть, без сохранения, можно в [демо](https://kamesen1n.github.io/living-economy-app/?demo).
+**Как начать:** открой [игру](https://kamesen1n.github.io/living-economy-app/play/) и нажми «Играть как гость». Просто посмотреть, без сохранения, можно в [демо](https://kamesen1n.github.io/living-economy-app/play/?demo).
+
+**На Android:** скачай [Nomad.apk](https://github.com/kamesen1n/living-economy-app/releases/latest/download/Nomad.apk), открой файл и разреши браузеру ставить приложения. Игра внутри обновляется сама. Нужен Android 7 или новее.
 
 Нашёл ошибку или есть идея? [Напиши сюда](https://github.com/kamesen1n/living-economy-app/issues).

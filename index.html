@@ -1,34 +1,111 @@
 <!doctype html>
-<html lang="ru">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
-    <meta name="theme-color" content="#0b1220" />
-    <link rel="manifest" href="./manifest.webmanifest" />
-    <link rel="icon" type="image/png" sizes="48x48" href="./icon-48.png" />
-    <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png" />
-    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
-    <title>Nomad: Living Economy</title>
-    <style>body { margin: 0; background: #0b1220; } #boot { position: fixed; inset: 0; display: grid; place-content: center; justify-items: center; gap: 16px; color: #8fe9ff; font: 600 14px/1.5 system-ui, sans-serif; text-align: center; padding: 24px; } #boot img { width: 72px; height: 72px; } #boot button { font: inherit; color: #06231a; background: #5be8a0; border: 0; border-radius: 10px; padding: 11px 18px; }</style>
-    <script>
-      // Страница из кэша может просить файлы прошлой сборки. Тогда один раз берём свежую страницу, а если не помогло — говорим об этом.
-      (function () {
-        var ru = /^ru|^uk|^be|^kk/i.test(navigator.language || "");
-        window.__stale = function () {
-          var u = new URL(location.href), t = 0; try { t = Number(sessionStorage.getItem("le_fresh") || 0); } catch (e) {}
-          if (Date.now() - t > 60000 && !(Date.now() - Number(u.searchParams.get("v") || 0) < 60000)) { try { sessionStorage.setItem("le_fresh", String(Date.now())); } catch (e) {} u.searchParams.set("v", String(Date.now())); location.replace(u); return; }
-          var b = document.getElementById("boot"); if (!b) { b = document.createElement("div"); b.id = "boot"; document.body.appendChild(b); } b.style.background = "#0b1220"; b.style.zIndex = "99";
-          b.innerHTML = "<div>" + (ru ? "Игра обновляется.<br>Подождите минуту и нажмите кнопку." : "The game is updating.<br>Wait a minute, then tap the button.") + "</div><button>" + (ru ? "Обновить" : "Reload") + "</button>";
-          b.querySelector("button").onclick = function () { u.searchParams.set("v", String(Date.now())); location.replace(u); };
-        };
-        window.addEventListener("error", function (e) { var n = e.target && e.target.tagName; if (n === "SCRIPT" || (n === "LINK" && e.target.rel !== "icon" && e.target.rel !== "manifest" && e.target.rel !== "apple-touch-icon")) window.__stale(); }, true);
-        window.addEventListener("vite:preloadError", function (e) { e.preventDefault(); window.__stale(); });
-        window.__bootText = ru ? "Загрузка…" : "Loading…";
-      })();
-    </script>
-    <script type="module" crossorigin src="./assets/index-vMAMNlYk.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/react-CN0WTr1v.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-DaJRIIjD.css">
-  </head>
-  <body><div id="root"><div id="boot"><img src="./icon-192.png" alt="" /><div id="bt"></div></div></div><script>document.getElementById("bt").textContent = window.__bootText;</script></body>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nomad: Living Economy</title>
+<meta name="description" content="Start with $75 and a backpack. Find a job, open a café, move to the next country. A free living pixel city in your browser and on Android.">
+<meta property="og:title" content="Nomad: Living Economy">
+<meta property="og:description" content="Start with $75. Build a life anywhere. Free, in your browser or on Android.">
+<meta property="og:image" content="https://kamesen1n.github.io/living-economy-app/img/night.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0b1024">
+<link rel="icon" type="image/png" sizes="48x48" href="icon-48.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<script>
+// Старые ссылки и ярлыки: ?demo открывает демо, значок на рабочем столе открывает сразу игру.
+(function () {
+  var q = new URLSearchParams(location.search);
+  if (q.has("demo")) location.replace("play/?demo"); else if (matchMedia("(display-mode: standalone)").matches || navigator.standalone) location.replace("play/");
+})();
+</script>
+<style>
+:root { --bg: #0b1024; --ink: #f2efff; --soft: #b9b5dc; --line: rgba(150, 140, 230, .24); --green: #5be8a0; --cyan: #5fe3ff; --pink: #ff4fdc; }
+@font-face { font-family: Pixel; src: url(img/pixel-latin.woff2) format("woff2"); font-display: swap; unicode-range: U+0000-00FF, U+2000-206F; }
+@font-face { font-family: Pixel; src: url(img/pixel-cyrillic.woff2) format("woff2"); font-display: swap; unicode-range: U+0400-045F, U+0490-0491, U+2116; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; } body { margin: 0; background: var(--bg); color: var(--ink); font: 400 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+a { color: var(--cyan); } img, video { display: block; max-width: 100%; height: auto; }
+.wrap { width: min(1080px, 100%); margin: 0 auto; padding: 0 22px; }
+header { position: relative; min-height: 100svh; display: flex; flex-direction: column; overflow: hidden; }
+.city { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 45%; }
+.shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(11, 16, 36, .62) 0, rgba(11, 16, 36, .02) 20%, rgba(11, 16, 36, .12) 28%, rgba(11, 16, 36, .82) 50%, rgba(11, 16, 36, .96) 72%, var(--bg) 100%); }
+.top { position: relative; display: flex; align-items: center; gap: 11px; padding: calc(env(safe-area-inset-top) + 16px) 20px 0; }
+.top img { width: 42px; height: 42px; border-radius: 10px; } .top b { font: 400 13px/1 Pixel, monospace; }
+.lang { margin-left: auto; display: flex; background: rgba(11, 16, 36, .78); border: 1px solid var(--line); border-radius: 10px; padding: 3px; }
+.lang button { font: 600 14px/1 inherit; font-family: inherit; min-width: 42px; height: 34px; border: 0; border-radius: 7px; background: none; color: var(--soft); cursor: pointer; } .lang button[aria-pressed=true] { background: #4a3c92; color: #fff; }
+.lead { position: relative; margin-top: auto; padding: 0 22px calc(env(safe-area-inset-bottom) + 26px); }
+h1 { font: 400 clamp(23px, 6.9vw, 32px)/1.42 Pixel, monospace; margin: 0 0 14px; text-wrap: balance; text-shadow: 0 2px 0 var(--bg), 0 0 14px var(--bg), 0 0 26px var(--bg); } h1 i { font-style: normal; color: var(--green); }
+.lead p { text-shadow: 0 0 10px var(--bg), 0 0 18px var(--bg); margin: 0 0 20px; max-width: 34em; color: #dcd9f5; }
+.acts { display: grid; gap: 10px; }
+.btn { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 56px; padding: 10px 24px; border-radius: 13px; font-weight: 700; font-size: 17px; text-decoration: none; text-align: center; line-height: 1.25; }
+.btn.play { background: linear-gradient(180deg, #62f0ae, #2cc487); color: #04281b; } .btn.apk { background: rgba(28, 22, 62, .9); color: var(--ink); border: 1px solid #6a58c4; }
+.btn svg { flex: none; } .btn:focus-visible, .lang button:focus-visible, a:focus-visible, summary:focus-visible { outline: 3px solid var(--cyan); outline-offset: 3px; }
+.fine { font-size: 14px; color: var(--soft); margin: 12px 0 0 !important; }
+section { padding: 62px 0 0; } h2 { font: 400 clamp(17px, 4.6vw, 23px)/1.5 Pixel, monospace; margin: 0 0 20px; text-wrap: balance; }
+.steps { display: grid; gap: 44px; } .step { display: grid; gap: 18px; align-items: center; } .step img { width: min(300px, 82%); margin: 0 auto; border-radius: 22px; border: 1px solid #3a2f72; box-shadow: 0 24px 60px rgba(4, 2, 20, .6); }
+.step h3 { margin: 0 0 6px; font-size: 25px; line-height: 1.25; } .step p { margin: 0; color: var(--soft); max-width: 32em; }
+.places { display: grid; gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; } .places div { background: #110f2b; padding: 17px 20px; } .places b { display: block; font-size: 19px; } .places span { color: var(--soft); font-size: 15.5px; }
+.get { background: #15112f; border: 1px solid #3a2f72; border-radius: 20px; padding: 26px 22px; } .get h2 { margin-bottom: 14px; } .get ol { margin: 0 0 20px; padding-left: 22px; } .get li { margin: 8px 0; } .get li::marker { color: var(--pink); font-weight: 700; }
+.note { color: var(--soft); font-size: 15px; margin: 16px 0 0; }
+footer { padding: 54px 0 44px; color: var(--soft); font-size: 15px; } footer a { margin-right: 18px; display: inline-block; padding: 6px 0; }
+@media (min-width: 860px) {
+  .acts { display: flex; } h1 { font-size: 40px; } .lead { width: min(1080px, 100%); margin: auto auto 0; padding: 0 22px 64px; } .lead p { font-size: 19px; } .top { width: min(1080px, 100%); margin: 0 auto; }
+  .shade { background: linear-gradient(90deg, rgba(11, 16, 36, .94) 0, rgba(11, 16, 36, .8) 42%, rgba(11, 16, 36, .15) 100%), linear-gradient(180deg, transparent 60%, var(--bg) 100%); }
+  .step { grid-template-columns: 1fr 1fr; gap: 60px; } .step:nth-child(even) .txt { order: 2; } .places { grid-template-columns: repeat(3, 1fr); } section { padding-top: 96px; } .get { padding: 38px 42px; }
+}
+@media (prefers-reduced-motion: reduce) { video.city { display: none; } header { background: url(img/night.jpg) center/cover; } }
+</style>
+</head>
+<body>
+<header>
+  <video class="city" autoplay muted loop playsinline poster="img/night.jpg" src="img/night.mp4" aria-hidden="true"></video><div class="shade"></div>
+  <div class="top"><img src="icon-192.png" alt=""><b>NOMAD</b><div class="lang" role="group" aria-label="Language"><button data-l="en">EN</button><button data-l="ru">RU</button></div></div>
+  <div class="lead">
+    <h1 data-t="h1"></h1><p data-t="sub"></p>
+    <div class="acts">
+      <a class="btn play" href="play/"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M4 2l11 7-11 7z" fill="currentColor"/></svg><span data-t="play"></span></a>
+      <a class="btn apk" data-apk href="https://github.com/kamesen1n/living-economy-app/releases/latest/download/Nomad.apk"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3v9M6 8.5l4 4 4-4M3 16.5h14"/></svg><span data-t="apk"></span></a>
+    </div>
+    <p class="fine" data-t="free"></p>
+  </div>
+</header>
+<main class="wrap">
+  <section><div class="steps">
+    <div class="step"><div class="txt"><h3 data-t="s1"></h3><p data-t="p1"></p></div><img data-i="work" width="620" height="1105" loading="lazy" alt=""></div>
+    <div class="step"><div class="txt"><h3 data-t="s2"></h3><p data-t="p2"></p></div><img data-i="biz" width="620" height="1105" loading="lazy" alt=""></div>
+    <div class="step"><div class="txt"><h3 data-t="s3"></h3><p data-t="p3"></p></div><img data-i="move" width="620" height="1105" loading="lazy" alt=""></div>
+  </div></section>
+  <section><h2 data-t="where"></h2><div class="places"><div><b data-t="c1"></b><span data-t="d1"></span></div><div><b data-t="c2"></b><span data-t="d2"></span></div><div><b data-t="c3"></b><span data-t="d3"></span></div></div><p class="note" data-t="next"></p></section>
+  <section id="android"><div class="get"><h2 data-t="inst"></h2><ol><li data-t="i1"></li><li data-t="i2"></li><li data-t="i3"></li></ol>
+    <a class="btn apk" data-apk href="https://github.com/kamesen1n/living-economy-app/releases/latest/download/Nomad.apk"><span data-t="apk"></span></a>
+    <p class="note" data-t="keep"></p></div></section>
+</main>
+<footer class="wrap"><a href="play/?demo" data-t="demo"></a><a href="https://github.com/kamesen1n/living-economy-app/issues" data-t="bug"></a><a href="https://github.com/kamesen1n/living-economy-app" data-t="more"></a></footer>
+<script>
+(function () {
+  var T = {
+    en: { h1: "Start with <i>$75</i>.<br>Build a life anywhere.", sub: "Rent a bed, find a job, open a café, move to the next country. A living pixel city that keeps going while you're away.", play: "Play in browser", cont: "Continue your game", apk: "Download for Android", free: "Free. No sign-up. English and Russian.",
+      s1: "Work", p1: "Deliver food, guide tourists, sell homes. Take an order and watch it cross a map full of people, bikes and boats.", s2: "Build", p2: "Open a café or a bike rental, add staff and hire a manager. Your businesses earn while you sleep.", s3: "Move", p3: "When your businesses can run without you, buy a ticket and start again in a new country with a new currency.",
+      where: "Asia is only the start", c1: "Nha Trang", d1: "Vietnam. The cheapest place to live, right by the sea.", c2: "Phuket", d2: "Thailand. A big island with higher prices and better pay.", c3: "North Goa", d3: "India. Beach villages, palms and cows on the sand.", next: "More of Asia comes next, then Europe, Africa and the Americas.",
+      inst: "Install on Android", i1: "Tap Download and open the file Nomad.apk.", i2: "Android will ask if your browser may install apps. Allow it.", i3: "If Play Protect warns about an unknown app, that's because the game isn't on Google Play yet. Tap Install anyway if you trust us.", keep: "Your character lives in the browser or in the app where you started, and the two are separate for now. Don't clear the data or uninstall the app if you want to keep playing.",
+      demo: "Try the demo", bug: "Report a bug", more: "About the project", title: "Nomad: Living Economy", ip: "The app is for Android only. On this device, play in the browser." },
+    ru: { h1: "Начни с <i>$75</i>.<br>Построй жизнь где угодно.", sub: "Сними койку, найди работу, открой кафе, переезжай в следующую страну. Живой пиксельный город, который не останавливается без тебя.", play: "Играть в браузере", cont: "Продолжить игру", apk: "Скачать для Android", free: "Бесплатно. Без регистрации. На русском и английском.",
+      s1: "Работай", p1: "Развози заказы, води туристов, продавай дома. Возьми заказ и смотри, как он едет по карте среди людей, байков и лодок.", s2: "Строй", p2: "Открой кафе или прокат байков, добавь места и найми управляющего. Дела приносят доход, даже когда ты спишь.", s3: "Переезжай", p3: "Когда дела работают без тебя, купи билет и начни в новой стране, с новой валютой.",
+      where: "Азия — только старт", c1: "Нячанг", d1: "Вьетнам. Жить дешевле всего, и море рядом.", c2: "Пхукет", d2: "Таиланд. Большой остров: цены выше, но и платят лучше.", c3: "Северный Гоа", d3: "Индия. Деревни у моря, пальмы и коровы на песке.", next: "Дальше остальная Азия, потом Европа, Африка и обе Америки.",
+      inst: "Как поставить на Android", i1: "Нажми «Скачать» и открой файл Nomad.apk.", i2: "Android спросит, можно ли браузеру ставить приложения. Разреши.", i3: "Если Play Защита предупредит о неизвестном приложении, это потому, что игры пока нет в Google Play. Доверяешь нам — нажми «Всё равно установить».", keep: "Персонаж живёт там, где ты начал: в браузере или в приложении. Пока это два разных персонажа. Не очищай данные и не удаляй приложение, если хочешь играть дальше.",
+      demo: "Попробовать демо", bug: "Сообщить об ошибке", more: "О проекте", title: "Nomad: Living Economy", ip: "Приложение только для Android. На этом устройстве играй в браузере." } };
+  var view = {}; try { view = JSON.parse(localStorage.getItem("le_view") || "{}"); } catch (e) {}
+  var been = false; try { for (var i = 0; i < localStorage.length; i++) if (/^sb-.*-auth-token$/.test(localStorage.key(i))) been = true; } catch (e) {}
+  var ios = /iPhone|iPad|iPod/.test(navigator.userAgent);
+  function set(l) {
+    var t = T[l]; document.documentElement.lang = l; document.querySelectorAll("[data-t]").forEach(function (n) { var k = n.dataset.t; if (k === "play" && been) k = "cont"; if (k === "h1") n.innerHTML = t[k]; else n.textContent = t[k]; });
+    document.querySelectorAll("[data-i]").forEach(function (n) { n.src = "img/" + n.dataset.i + "-" + l + ".jpg"; }); document.querySelectorAll(".lang button").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.l === l)); });
+    if (ios) { document.querySelectorAll("[data-apk]").forEach(function (a) { a.hidden = true; a.style.display = "none"; }); document.querySelector("#android").hidden = true; document.querySelector("[data-t=free]").textContent = t.free + " " + t.ip; }
+  }
+  document.querySelectorAll(".lang button").forEach(function (b) { b.onclick = function () { view.lang = b.dataset.l; try { localStorage.setItem("le_view", JSON.stringify(view)); } catch (e) {} set(view.lang); }; });
+  set(T[view.lang] ? view.lang : /^(ru|be|uk|kk|ky|uz|tg|hy|az)/i.test(navigator.language || "") ? "ru" : "en");
+})();
+</script>
+</body>
 </html>

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+    <meta name="theme-color" content="#0b1220" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/png" sizes="48x48" href="./icon-48.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <title>Nomad: Living Economy</title>
+    <style>body { margin: 0; background: #0b1220; } #boot { position: fixed; inset: 0; display: grid; place-content: center; justify-items: center; gap: 16px; color: #8fe9ff; font: 600 14px/1.5 system-ui, sans-serif; text-align: center; padding: 24px; } #boot img { width: 72px; height: 72px; } #boot button { font: inherit; color: #06231a; background: #5be8a0; border: 0; border-radius: 10px; padding: 11px 18px; }</style>
+    <script>
+      // Страница из кэша может просить файлы прошлой сборки. Тогда один раз берём свежую страницу, а если не помогло — говорим об этом.
+      (function () {
+        var ru = /^ru|^uk|^be|^kk/i.test(navigator.language || "");
+        window.__stale = function () {
+          var u = new URL(location.href), t = 0; try { t = Number(sessionStorage.getItem("le_fresh") || 0); } catch (e) {}
+          if (Date.now() - t > 60000 && !(Date.now() - Number(u.searchParams.get("v") || 0) < 60000)) { try { sessionStorage.setItem("le_fresh", String(Date.now())); } catch (e) {} u.searchParams.set("v", String(Date.now())); location.replace(u); return; }
+          var b = document.getElementById("boot"); if (!b) { b = document.createElement("div"); b.id = "boot"; document.body.appendChild(b); } b.style.background = "#0b1220"; b.style.zIndex = "99";
+          b.innerHTML = "<div>" + (ru ? "Игра обновляется.<br>Подождите минуту и нажмите кнопку." : "The game is updating.<br>Wait a minute, then tap the button.") + "</div><button>" + (ru ? "Обновить" : "Reload") + "</button>";
+          b.querySelector("button").onclick = function () { u.searchParams.set("v", String(Date.now())); location.replace(u); };
+        };
+        window.addEventListener("error", function (e) { var n = e.target && e.target.tagName; if (n === "SCRIPT" || (n === "LINK" && e.target.rel !== "icon" && e.target.rel !== "manifest" && e.target.rel !== "apple-touch-icon")) window.__stale(); }, true);
+        window.addEventListener("vite:preloadError", function (e) { e.preventDefault(); window.__stale(); });
+        window.__bootText = ru ? "Загрузка…" : "Loading…";
+      })();
+    </script>
+    <script type="module" crossorigin src="./assets/index-C9XNqGve.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/react-CN0WTr1v.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-CZ2PqNdX.css">
+  </head>
+  <body><div id="root"><div id="boot"><img src="./icon-192.png" alt="" /><div id="bt"></div></div></div><script>document.getElementById("bt").textContent = window.__bootText;</script></body>
+</html>
