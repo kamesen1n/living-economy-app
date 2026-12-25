@@ -6,22 +6,24 @@
 
 <p align="center">
   <img src="readme/globe.jpg" width="24%" alt="Choosing a city on the globe">
-  <img src="readme/goa.jpg" width="24%" alt="North Goa by day">
-  <img src="readme/phuket-night.jpg" width="24%" alt="Patong at night">
-  <img src="readme/nhatrang.jpg" width="24%" alt="Opening a business in Nha Trang">
+  <img src="readme/danang-night.jpg" width="24%" alt="The Dragon Bridge in Da Nang at night">
+  <img src="readme/bali.jpg" width="24%" alt="Kuta and the bay in Bali">
+  <img src="readme/galle.jpg" width="24%" alt="Galle Fort at sunset">
 </p>
 
 ## English
 
 A free pixel-art life and economy game about living as a nomad anywhere in the world. You arrive in a new city with a little cash and a backpack. Rent a hostel bed, find a job, open your first business, and when it can run without you, move on to the next country.
 
-**The whole world is the goal, Asia is the start.** The first three places are by the sea in Vietnam, Thailand and India. The rest of Asia comes next, then Europe, Africa and the Americas.
+**The whole world is the goal, Asia is the start.** The first six places are by the sea in Vietnam, Thailand, India, Indonesia and Sri Lanka. The rest of Asia comes next, then Europe, Africa and the Americas.
 
 **What you can do now**
-- Start in one of three places: **Nha Trang** (Vietnam), **Phuket** (Thailand) or **North Goa** (India). Each has its own map, currency and sights, and you can look around the others before you move.
+- Start in one of six places: **Nha Trang** or **Da Nang** (Vietnam), **Phuket** (Thailand), **North Goa** (India), **Bali** (Indonesia) or **Galle** (Sri Lanka). Each has its own map, currency, weather, festivals and sights, and you can look around the others before you move.
 - Work as a courier, waiter, guide and more. Every order is a small task on a living map with people, bikes and boats.
-- Rent a home, from a hostel bed to a villa. Better homes give more energy.
-- Open businesses, hire managers and earn while you are away.
+- Rent a home, from a hostel bed to a villa, or buy your own and rent it out. Better homes give more energy.
+- Open businesses, upgrade them, hire managers and earn while you are away.
+- Meet the neighbors: profiles, friends, reviews and jobs at other players' businesses. Bots are always marked as bots.
+- Deal with weather, local holidays and small situations at work, and collect achievements.
 - See every business at a glance: the overview on the globe shows what each country earns and where you are needed first.
 - Build your reputation: it raises your pay and opens better jobs and new cities.
 - Watch day and night follow the real local time of each city.
@@ -30,13 +32,10 @@ A free pixel-art life and economy game about living as a nomad anywhere in the w
 **A fair economy.** A game day lasts 6 hours and the world keeps going without you. If you take a break, your costs shrink every day, so you won't come back to a debt.
 
 **What's planned**
-- Player profiles, ratings, friends and hiring each other
-- Your own home and bigger businesses
-- Changing weather and local holidays that affect the city and your work
-- More real-life detail in every job: tips, deposits, bike licences and repairs
 - Visas, flights and other bits of real nomad life
-- More cities in Vietnam, Thailand and India: Da Nang, Bangkok, Samui, Mumbai, Delhi and others
-- Next countries: South Korea, Armenia, Indonesia, Cambodia, Laos, the Philippines, Sri Lanka, Nepal
+- Bike licences, taxis, banks and loans
+- More cities in Thailand and India: Bangkok, Samui, Mumbai, Delhi and others
+- Next countries: South Korea, Armenia, Cambodia, Laos, the Philippines, Nepal
 - Later, other parts of the world: Europe, Africa, North and Latin America
 - The game on Google Play
 
@@ -53,17 +52,21 @@ A free pixel-art life and economy game about living as a nomad anywhere in the w
 
 Found a bug or have an idea? [Open an issue](https://github.com/kamesen1n/living-economy-app/issues).
 
+Coastlines of Da Nang, Bali and Galle: © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), via geo-maps.
+
 ## Русский
 
 Бесплатная пиксельная игра про экономику и жизнь кочевника по всему миру. Ты приезжаешь в новый город с рюкзаком и небольшими деньгами. Снимаешь койку в хостеле, находишь работу, открываешь первое дело, а когда оно работает без тебя, переезжаешь в следующую страну.
 
-**Цель — весь мир, Азия — только старт.** Первые три места стоят у моря во Вьетнаме, Таиланде и Индии. Дальше остальная Азия, потом Европа, Африка и обе Америки.
+**Цель — весь мир, Азия — только старт.** Первые шесть мест стоят у моря во Вьетнаме, Таиланде, Индии, Индонезии и Шри-Ланке. Дальше остальная Азия, потом Европа, Африка и обе Америки.
 
 **Что уже есть**
-- Три места на старте: **Нячанг** (Вьетнам), **Пхукет** (Таиланд) и **Северный Гоа** (Индия). У каждого своя карта, валюта и достопримечательности. Чужой город можно посмотреть ещё до переезда.
+- Шесть мест на старте: **Нячанг** и **Дананг** (Вьетнам), **Пхукет** (Таиланд), **Северный Гоа** (Индия), **Бали** (Индонезия) и **Галле** (Шри-Ланка). У каждого своя карта, валюта, погода, праздники и достопримечательности. Чужой город можно посмотреть ещё до переезда.
 - Работа курьером, официантом, гидом и не только. Каждый заказ — маленькое дело на живой карте с людьми, байками и лодками.
-- Жильё от койки в хостеле до виллы. Чем лучше дом, тем больше сил.
-- Свои дела и управляющие, которые приносят доход, пока тебя нет.
+- Жильё от койки в хостеле до виллы. Можно купить своё и сдавать. Чем лучше дом, тем больше сил.
+- Свои дела с уровнями и управляющими, которые приносят доход, пока тебя нет.
+- Соседи: профили, друзья, отзывы и работа у других игроков. Боты всегда подписаны.
+- Погода, местные праздники, случаи на смене и ачивки.
 - Общий счёт на глобусе: сколько приносит каждая страна и куда зайти первым делом.
 - Репутация: она повышает оплату, открывает хорошую работу и новые города.
 - День и ночь по настоящему местному времени каждого города.
@@ -72,13 +75,10 @@ Found a bug or have an idea? [Open an issue](https://github.com/kamesen1n/living
 **Честная экономика.** Игровой день длится 6 часов, и мир живёт без тебя. Если сделать перерыв, расходы с каждым днём становятся меньше, и в долги отсутствие не загонит.
 
 **Что будет дальше**
-- Профили игроков, рейтинг, друзья и наём друг друга
-- Своё жильё и рост бизнеса
-- Смена погоды и местные праздники, которые влияют на город и работу
-- Больше настоящей жизни в каждой профессии: чаевые, залоги, права и ремонт байка
 - Визы, перелёты и другие мелочи настоящей кочевой жизни
-- Новые города во Вьетнаме, Таиланде и Индии: Дананг, Бангкок, Самуи, Мумбай, Дели и другие
-- Следующие страны: Южная Корея, Армения, Индонезия, Камбоджа, Лаос, Филиппины, Шри-Ланка, Непал
+- Права на байк, такси, банк и кредиты
+- Новые города в Таиланде и Индии: Бангкок, Самуи, Мумбай, Дели и другие
+- Следующие страны: Южная Корея, Армения, Камбоджа, Лаос, Филиппины, Непал
 - Потом другие части света: Европа, Африка, Северная и Латинская Америка
 - Игра в Google Play
 
@@ -94,3 +94,5 @@ Found a bug or have an idea? [Open an issue](https://github.com/kamesen1n/living
 **На Android:** скачай [Nomad.apk](https://kamesen1n.github.io/living-economy-app/Nomad.apk), открой файл и разреши браузеру ставить приложения. Игра внутри обновляется сама. Нужен Android 7 или новее.
 
 Нашёл ошибку или есть идея? [Напиши сюда](https://github.com/kamesen1n/living-economy-app/issues).
+
+Берега Дананга, Бали и Галле: © [участники OpenStreetMap](https://www.openstreetmap.org/copyright), набор geo-maps.
