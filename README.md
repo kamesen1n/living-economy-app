@@ -34,9 +34,9 @@ A free pixel-art life and economy game about living as a nomad anywhere in the w
 **What's planned**
 - Visas, flights and other bits of real nomad life
 - Bike licences, taxis, banks and loans
-- More cities in Thailand and India: Bangkok, Samui, Mumbai, Delhi and others
-- Next countries: South Korea, Armenia, Cambodia, Laos, the Philippines, Nepal
-- Later, other parts of the world: Europe, Africa, North and Latin America
+- More cities in Vietnam, Thailand and India: Hanoi, Ho Chi Minh City, Bangkok, Samui, Mumbai and others
+- 29 more countries, already marked on the globe as "soon": from Japan, Georgia and Turkey to Spain, Canada, Brazil and Australia
+- Different work in each country, real seasons and local weather
 - The game on Google Play
 
 **Good to know**
@@ -81,9 +81,9 @@ Libraries, the font and map data belong to their authors: [THIRD-PARTY.txt](THIR
 **Что будет дальше**
 - Визы, перелёты и другие мелочи настоящей кочевой жизни
 - Права на байк, такси, банк и кредиты
-- Новые города в Таиланде и Индии: Бангкок, Самуи, Мумбай, Дели и другие
-- Следующие страны: Южная Корея, Армения, Камбоджа, Лаос, Филиппины, Непал
-- Потом другие части света: Европа, Африка, Северная и Латинская Америка
+- Новые города во Вьетнаме, Таиланде и Индии: Ханой, Хошимин, Бангкок, Самуи, Мумбай и другие
+- Ещё 29 стран, они уже отмечены на глобусе как «скоро»: от Японии, Грузии и Турции до Испании, Канады, Бразилии и Австралии
+- Своя работа в каждой стране, настоящие времена года и местная погода
 - Игра в Google Play
 
 **Важно знать**
