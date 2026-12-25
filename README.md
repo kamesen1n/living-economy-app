@@ -52,7 +52,11 @@ A free pixel-art life and economy game about living as a nomad anywhere in the w
 
 Found a bug or have an idea? [Open an issue](https://github.com/kamesen1n/living-economy-app/issues).
 
-Coastlines of Da Nang, Bali and Galle: © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), via geo-maps.
+### Rights
+
+**© 2026 Karina Digital Studio (KDS). All rights reserved.** The game's code, maps, art, texts, music and sounds may not be copied, changed or released under another name without permission. You're welcome to play, record, stream and review the game and share the link. Details are in [LICENSE](LICENSE).
+
+Libraries, the font and map data belong to their authors: [THIRD-PARTY.txt](THIRD-PARTY.txt). Coastlines of Da Nang, Bali and Galle: © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), via geo-maps.
 
 ## Русский
 
@@ -95,4 +99,8 @@ Coastlines of Da Nang, Bali and Galle: © [OpenStreetMap contributors](https://w
 
 Нашёл ошибку или есть идея? [Напиши сюда](https://github.com/kamesen1n/living-economy-app/issues).
 
-Берега Дананга, Бали и Галле: © [участники OpenStreetMap](https://www.openstreetmap.org/copyright), набор geo-maps.
+### Права
+
+**© 2026 Karina Digital Studio (KDS). Все права защищены.** Код, карты, графику, тексты, музыку и звуки игры нельзя копировать, менять и выпускать под другим именем без разрешения. Играть, снимать видео, стримить, писать обзоры и делиться ссылкой можно. Подробности в файле [LICENSE](LICENSE) (на английском).
+
+Библиотеки, шрифт и данные карт принадлежат их авторам: [THIRD-PARTY.txt](THIRD-PARTY.txt). Берега Дананга, Бали и Галле: © [участники OpenStreetMap](https://www.openstreetmap.org/copyright), набор geo-maps.
