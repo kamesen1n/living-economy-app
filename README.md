@@ -18,7 +18,7 @@ A free pixel-art life and economy game about living as a nomad anywhere in the w
 **The whole world is the goal, Asia is the start.** The first six places are by the sea in Vietnam, Thailand, India, Indonesia and Sri Lanka. The rest of Asia comes next, then Europe, Africa and the Americas.
 
 **What you can do now**
-- Start in one of six places: **Nha Trang** or **Da Nang** (Vietnam), **Phuket** (Thailand), **North Goa** (India), **Bali** (Indonesia) or **Galle** (Sri Lanka). Each has its own map, currency, weather, festivals and sights, and you can look around the others before you move.
+- Start in one of eight places: **Nha Trang** or **Da Nang** (Vietnam), **Phuket** (Thailand), **North Goa** (India), **Bali** (Indonesia), **Galle** (Sri Lanka), **Busan** (South Korea) or **Batumi** (Georgia). Each has its own map, currency, weather, festivals and sights, and you can look around the others before you move.
 - Work as a courier, waiter, guide and more. Every order is a small task on a living map with people, bikes and boats.
 - Rent a home, from a hostel bed to a villa, or buy your own and rent it out. Better homes give more energy.
 - Open businesses, upgrade them, hire managers and earn while you are away.
@@ -56,7 +56,7 @@ Found a bug or have an idea? [Open an issue](https://github.com/kamesen1n/living
 
 **© 2026 Karina Digital Studio (KDS). All rights reserved.** The game's code, maps, art, texts, music and sounds may not be copied, changed or released under another name without permission. You're welcome to play, record, stream and review the game and share the link. Details are in [LICENSE](LICENSE).
 
-Libraries, the font and map data belong to their authors: [THIRD-PARTY.txt](THIRD-PARTY.txt). Coastlines of Da Nang, Bali and Galle: © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), via geo-maps.
+Libraries, the font and map data belong to their authors: [THIRD-PARTY.txt](THIRD-PARTY.txt). Coastlines of Da Nang, Bali, Galle, Busan and Batumi: © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), via geo-maps.
 
 ## Русский
 
@@ -65,7 +65,7 @@ Libraries, the font and map data belong to their authors: [THIRD-PARTY.txt](THIR
 **Цель — весь мир, Азия — только старт.** Первые шесть мест стоят у моря во Вьетнаме, Таиланде, Индии, Индонезии и Шри-Ланке. Дальше остальная Азия, потом Европа, Африка и обе Америки.
 
 **Что уже есть**
-- Шесть мест на старте: **Нячанг** и **Дананг** (Вьетнам), **Пхукет** (Таиланд), **Северный Гоа** (Индия), **Бали** (Индонезия) и **Галле** (Шри-Ланка). У каждого своя карта, валюта, погода, праздники и достопримечательности. Чужой город можно посмотреть ещё до переезда.
+- Восемь мест на старте: **Нячанг** и **Дананг** (Вьетнам), **Пхукет** (Таиланд), **Северный Гоа** (Индия), **Бали** (Индонезия), **Галле** (Шри-Ланка), **Пусан** (Южная Корея) и **Батуми** (Грузия). У каждого своя карта, валюта, погода, праздники и достопримечательности. Чужой город можно посмотреть ещё до переезда.
 - Работа курьером, официантом, гидом и не только. Каждый заказ — маленькое дело на живой карте с людьми, байками и лодками.
 - Жильё от койки в хостеле до виллы. Можно купить своё и сдавать. Чем лучше дом, тем больше сил.
 - Свои дела с уровнями и управляющими, которые приносят доход, пока тебя нет.
@@ -103,4 +103,4 @@ Libraries, the font and map data belong to their authors: [THIRD-PARTY.txt](THIR
 
 **© 2026 Karina Digital Studio (KDS). Все права защищены.** Код, карты, графику, тексты, музыку и звуки игры нельзя копировать, менять и выпускать под другим именем без разрешения. Играть, снимать видео, стримить, писать обзоры и делиться ссылкой можно. Подробности в файле [LICENSE](LICENSE) (на английском).
 
-Библиотеки, шрифт и данные карт принадлежат их авторам: [THIRD-PARTY.txt](THIRD-PARTY.txt). Берега Дананга, Бали и Галле: © [участники OpenStreetMap](https://www.openstreetmap.org/copyright), набор geo-maps.
+Библиотеки, шрифт и данные карт принадлежат их авторам: [THIRD-PARTY.txt](THIRD-PARTY.txt). Берега Дананга, Бали, Галле, Пусана и Батуми: © [участники OpenStreetMap](https://www.openstreetmap.org/copyright), набор geo-maps.

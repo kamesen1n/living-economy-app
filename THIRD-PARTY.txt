@@ -3,7 +3,8 @@ Nomad: Living Economy — third-party materials
 These parts were made by other people. They keep their own licences, and the
 LICENSE of the game does not change them.
 
-Maps:  coastlines of Da Nang, Bali and Galle are based on OpenStreetMap data,
+Maps:  coastlines of Da Nang, Bali, Galle, Busan and Batumi are based on
+       OpenStreetMap data,
        (c) OpenStreetMap contributors, Open Database License (ODbL) 1.0,
        https://www.openstreetmap.org/copyright (via geo-maps).
 Globe: country outlines from Natural Earth (public domain), via world-atlas.
